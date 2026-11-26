@@ -1,234 +1,90 @@
 <div align="center">
 
-# Hi, I'm Hany Sabry 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:02569B,100:0D1117&text=Hany%20Sabry&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=twinkling&desc=Senior%20Flutter%20Developer%20%26%20Mobile%20Engineering%20Lead&descSize=20&descAlignY=60" alt="Hany Sabry header" />
 
-### Senior Flutter Developer | Mobile Software Engineer
+<a href="https://github.com/eng-hanysabry">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=54C5F8&center=true&vCenter=true&width=700&lines=Senior+Flutter+Developer;Clean+%26+Modular+Architecture+(14%2B+packages);BLoC+%C2%B7+Cubit+%C2%B7+Riverpod+%C2%B7+RxDart;CI%2FCD+with+GitHub+Actions+%C2%B7+Shorebird+%C2%B7+Mason+%C2%B7+FVM;AI-Augmented+%26+Spec-Driven+Development" alt="Typing animation" />
+</a>
 
-I build scalable, production-ready Flutter applications with clean architecture, modular systems, polished UI, and reliable release workflows.
+<br/>
 
-[![Profile views](https://komarev.com/ghpvc/?username=eng-hanysabry&label=Profile%20views&color=06b6d4&style=flat)](https://github.com/eng-hanysabry)
-[![GitHub followers](https://img.shields.io/github/followers/eng-hanysabry?label=Followers&style=flat&color=8b5cf6)](https://github.com/eng-hanysabry?tab=followers)
-[![GitHub](https://img.shields.io/badge/GitHub-eng--hanysabry-181717?style=flat&logo=github)](https://github.com/eng-hanysabry)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hany%20Sabry-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/hany-sabry)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:hanysabry.dev@example.com)
+![Egypt](https://img.shields.io/badge/Based%20in-Egypt-0D1117?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Remote](https://img.shields.io/badge/Open%20to-Remote%20%26%20Relocation-02569B?style=for-the-badge)
+[![Email](https://img.shields.io/badge/Email-sabryhany%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sabryhany@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About me
 
-I'm a **Senior Flutter Developer and Mobile Software Engineer** with **5+ years of experience** building scalable mobile applications across **SaaS, ERP, FinTech, logistics, marketplaces, and enterprise systems**.
+I'm a **Senior Flutter Developer and Mobile Engineering Lead** with **5+ years** shipping production apps in FinTech, logistics, SaaS, ERP and marketplaces.
 
-I focus on:
-
-- Building high-quality Flutter applications with a strong production engineering mindset.
-- Designing scalable codebases using **Clean Architecture**, **Modular Architecture**, and package-based systems.
-- Improving performance, reliability, release speed, and developer experience.
-- Creating maintainable mobile products with strong UI quality and predictable state management.
-- Using AI-augmented development workflows with tools such as **Cursor**, **Claude**, **Codex**, **GPT-4o**, and **Spec Kit**.
+- Clean Architecture and modular, multi-package systems (**14+ independent packages**).
+- Apps serving **50K+ users**.
+- Performance gains of up to **40%** and **35-40% fewer crashes** through stability and release-quality work.
+- **50% less manual effort** on data and domain layers through AI-augmented, spec-driven workflows.
+- Currently building [MultiStore](https://github.com/eng-hanysabry/multistore): a multi-tenant platform (NestJS + PostgreSQL RLS + Flutter).
 
 ---
 
-## 🚀 Highlights
+## Tech stack
 
-| Metric | Impact |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,github,githubactions,git,nestjs,ts,postgres,java,py,androidstudio,vscode,figma&perline=7" alt="Tech stack icons" />
+
+</div>
+
+| Area | Tools |
 | --- | --- |
-| **5+ years** | Production mobile software engineering experience |
-| **40%** | Performance improvement across critical app flows |
-| **35–40%** | Crash-rate reduction through stability and release-quality work |
-| **50K+ users** | Scalable Flutter foundations serving real users |
-| **14+ packages** | Modular package-based systems managed and maintained |
-| **30%** | Release-cycle reduction through CI/CD and automation |
+| State management | BLoC, Cubit, Riverpod, RxDart, Provider |
+| Architecture | Clean Architecture, modular multi-package monorepos |
+| Backend and realtime | REST, Firebase, Socket.io, Pusher |
+| CI/CD and tooling | GitHub Actions, Shorebird OTA, Mason, FVM |
+| AI-augmented workflow | Cursor, Claude, Codex, Spec Kit |
 
 ---
 
-## 🧠 Core Expertise
+## Featured apps
 
-### Mobile Development
+| App | What it is | Stack | Get it |
+| --- | --- | --- | --- |
+| **Gold Flow** | FinTech gold trading and wallet with real-time market data | Flutter, Cubit, REST, Socket.io | [![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/gold-flow/id6766022659) |
+| **Petro Wallet** | Employee and station wallet for petroleum payments | Flutter, REST, GitHub Actions | [![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/petro-wallet-employee-station/id6756313211) |
+| **Yotla Apps** | Multi-tenant SaaS app family sharing one package base | Flutter, Provider, Mason, FVM | [![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/id6474090796) |
+| **Naqelco Client** | Logistics app for shipment requests and live tracking | Flutter, Bloc, Pusher, REST | [![Google Play](https://img.shields.io/badge/Google%20Play-3DDC84?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.aait.flutter.naqelco.user) |
+| **Naqelco Provider** | Driver and provider side of the logistics platform | Flutter, Bloc, Pusher, REST | [![Google Play](https://img.shields.io/badge/Google%20Play-3DDC84?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.aait.flutter.naqelco.provider) |
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-### Architecture
-
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-06B6D4?style=flat)
-![Modular Architecture](https://img.shields.io/badge/Modular%20Architecture-8B5CF6?style=flat)
-![Package Based Systems](https://img.shields.io/badge/Package--Based%20Systems-22C55E?style=flat)
-
-### State Management
-
-![Bloc](https://img.shields.io/badge/Bloc-3B82F6?style=flat)
-![Cubit](https://img.shields.io/badge/Cubit-06B6D4?style=flat)
-![Riverpod](https://img.shields.io/badge/Riverpod-42A5F5?style=flat)
-![Provider](https://img.shields.io/badge/Provider-7C3AED?style=flat)
-![RxDart](https://img.shields.io/badge/RxDart-B7178C?style=flat)
-
-### Backend & APIs
-
-![REST APIs](https://img.shields.io/badge/REST%20APIs-111827?style=flat)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socketdotio&logoColor=white)
-![Pusher](https://img.shields.io/badge/Pusher-300D4F?style=flat)
-
-### DevOps & Automation
-
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Shorebird](https://img.shields.io/badge/Shorebird-38BDF8?style=flat)
-![FVM](https://img.shields.io/badge/FVM-02569B?style=flat)
-![Mason](https://img.shields.io/badge/Mason-7C3AED?style=flat)
-![Makefiles](https://img.shields.io/badge/Makefiles-111827?style=flat)
-
-### AI Tooling
-
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat)
-![Claude](https://img.shields.io/badge/Claude-D97706?style=flat)
-![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat)
-![GPT-4o](https://img.shields.io/badge/GPT--4o-10A37F?style=flat)
-![Spec Kit](https://img.shields.io/badge/Spec%20Kit-8B5CF6?style=flat)
+Also delivered (client work, no public links): **Panda-M**, **Architro**, **Benaa-M**, **Rishah**, **Diar Al Anfal** (Odoo ERP).
 
 ---
 
-## 💼 Experience
+## Open source
 
-### Geexar
-
-**Senior Flutter Developer / Mobile Engineering Lead**
-
-- Led production Flutter delivery using Clean Architecture, modular feature boundaries, and scalable package ownership.
-- Engineered AI-augmented development workflows to improve specification quality, implementation speed, and review consistency.
-- Improved performance, release confidence, and CI/CD practices for enterprise-grade mobile products.
-
-### AAIT
-
-**Flutter Developer**
-
-- Built SaaS, ERP, logistics, marketplace, and FinTech mobile experiences with resilient API integrations.
-- Improved maintainability through reusable modules, shared packages, and disciplined state-management patterns.
-- Collaborated with product, backend, QA, and design teams to ship stable client-facing applications.
-
-### New Horizons
-
-**Mobile Software Engineer**
-
-- Delivered Flutter applications with strong foundations in Dart, Java, REST APIs, Firebase, and performance tuning.
-- Built a production engineering mindset around reliability, accessibility, observability, and clean user experiences.
-
-### UpWork
-
-**Freelance Flutter Developer**
-
-- Partnered with international clients to scope, build, and stabilize mobile apps for remote-first delivery.
-- Balanced rapid iteration with production quality through clear milestones, transparent communication, and pragmatic architecture.
+- [multistore](https://github.com/eng-hanysabry/multistore): NestJS API with PostgreSQL row-level security and a Flutter app.
+- [flutter-playbook](https://github.com/eng-hanysabry/flutter-playbook): Git-backed lessons workflow that stops repeated Flutter bugs.
+- [administrative_module](https://github.com/eng-hanysabry/administrative_module): Flutter monorepo with core, auth and logic packages.
 
 ---
 
-## 📱 Featured Projects
-
-### Panda-M
-
-A scalable marketplace mobile experience focused on smooth browsing, reliable checkout journeys, and production-ready modular delivery.
-
-**Tech:** Flutter, Dart, Bloc, REST APIs, Firebase
-
-**Highlights:** Modular feature architecture, performance-focused product flows, reusable shared components.
-
-### Gold Flow
-
-A FinTech-style gold trading and wallet experience with precise UI states, secure workflows, and real-time data patterns.
-
-**Tech:** Flutter, Cubit, REST APIs, Socket.io
-
-**Highlights:** Real-time market interactions, clean domain boundaries, reduced failure-prone UI states.
-
-### Benaa-M
-
-An enterprise construction and ERP mobile platform designed for field teams, approvals, reporting, and dependable workflows.
-
-**Tech:** Flutter, Riverpod, Clean Architecture, Firebase
-
-**Highlights:** Enterprise workflow mapping, role-aware screens, optimized complex forms.
-
-### Naqelco
-
-A logistics application covering shipment operations, tracking experiences, live updates, and scalable driver/customer journeys.
-
-**Tech:** Flutter, Bloc, Pusher, REST APIs
-
-**Highlights:** Live operational updates, high-signal tracking UX, resilient API error handling.
-
-### Yotla Apps
-
-A multi-app food and commerce ecosystem with refined ordering flows, reusable packages, and maintainable platform foundations.
-
-**Tech:** Flutter, Provider, Mason, FVM
-
-**Highlights:** Multi-app code reuse, template-driven delivery, consistent design language.
-
-### Petro Wallet
-
-A wallet and payments product for petroleum-related use cases with secure transaction journeys and polished account experiences.
-
-**Tech:** Flutter, Dart, REST APIs, GitHub Actions
-
-**Highlights:** Secure wallet journeys, CI/CD release discipline, transaction-focused UX.
-
-### Rishah
-
-A creative marketplace/product app with premium interfaces, rich browsing patterns, and conversion-focused mobile interactions.
-
-**Tech:** Flutter, RxDart, Clean Architecture, Firebase
-
-**Highlights:** Premium UI execution, reactive data streams, reusable visual systems.
-
-### Diar Al Anfal
-
-A real-estate and services mobile experience supporting discovery, inquiry, and enterprise content-management workflows.
-
-**Tech:** Flutter, Cubit, REST APIs, Shorebird
-
-**Highlights:** Elegant discovery flows, hotfix-ready release path, maintainable modules.
-
----
-
-## 🏆 Certificates & Learning
-
-- **Anthropic** — AI-assisted engineering workflows, prompt discipline, and modern development acceleration.
-- **Udemy Flutter Courses** — Advanced Flutter, Dart, architecture, state management, APIs, and production app development.
-- **New Horizons** — Professional software engineering, mobile development foundations, and enterprise delivery practices.
-
----
-
-## 📊 GitHub Activity
+## GitHub stats
 
 <div align="center">
 
-![Hany's GitHub stats](https://github-readme-stats.vercel.app/api?username=eng-hanysabry&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=eng-hanysabry&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng-hanysabry&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eng-hanysabry&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub streak](https://streak-stats.demolab.com?user=eng-hanysabry&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=eng-hanysabry&theme=tokyonight&hide_border=true" alt="Streak stats" />
 
 </div>
 
 ---
 
-## 📫 Contact
-
-- **Location:** Egypt | Open to Relocation | Open to Remote
-- **Email:** [hanysabry.dev@example.com](mailto:hanysabry.dev@example.com)
-- **Phone:** +20 000 000 0000 | +20 000 000 0000
-- **LinkedIn:** [linkedin.com/in/hany-sabry](https://www.linkedin.com/in/hany-sabry)
-- **GitHub:** [github.com/eng-hanysabry](https://github.com/eng-hanysabry)
-
----
-
 <div align="center">
 
-### Open to senior Flutter engineering roles, international remote jobs, enterprise clients, SaaS companies, and mobile tech-lead opportunities.
+<img src="https://raw.githubusercontent.com/eng-hanysabry/eng-hanysabry/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 
-Thanks for visiting my profile! 🚀
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0D1117,100:02569B" alt="Footer" />
 
 </div>
