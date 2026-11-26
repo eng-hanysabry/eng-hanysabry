@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:02569B,100:0D1117&text=Hany%20Sabry&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=twinkling&desc=Senior%20Flutter%20Developer%20%26%20Mobile%20Engineering%20Lead&descSize=20&descAlignY=60" alt="Hany Sabry header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:02569B,100:0D1117&text=Hany%20Sabry&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Senior%20Flutter%20Developer%20%7C%20Mobile%20Engineering%20Lead&descSize=20&descAlignY=60" alt="Hany Sabry header" />
 
 <a href="https://github.com/eng-hanysabry">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=54C5F8&center=true&vCenter=true&width=700&lines=Senior+Flutter+Developer;Clean+%26+Modular+Architecture+(14%2B+packages);BLoC+%C2%B7+Cubit+%C2%B7+Riverpod+%C2%B7+RxDart;CI%2FCD+with+GitHub+Actions+%C2%B7+Shorebird+%C2%B7+Mason+%C2%B7+FVM;AI-Augmented+%26+Spec-Driven+Development" alt="Typing animation" />
